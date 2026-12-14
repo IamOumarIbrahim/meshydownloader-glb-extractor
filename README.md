@@ -15,10 +15,10 @@
 
 ## What it does
 
-- **Worker interception:** Hooks into browser Web Workers through the Chrome DevTools Protocol (CDP) to capture decrypted 3D data from memory.
-- **Clean asset export:** Saves complete GL Transmission Format (GLB) files to your local drive without manual network inspection.
-- **Anti-detection automation:** Runs an off-screen browser session to avoid bot blocks and keep render loops active during decryption.
-- **Desktop interface:** Provides a graphical user interface (GUI) with real-time logs, URL input, and folder selection.
+- **Worker interception:** Captures decrypted 3D data from browser memory.
+- **Asset export:** Saves complete GLB files directly to disk.
+- **Stealth browsing:** Runs background sessions to bypass bot detection.
+- **Desktop interface:** Provides a clean GUI with live logs.
 
 ## Quick start
 
